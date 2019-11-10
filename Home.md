@@ -1,6 +1,4 @@
 Welcome to the REST-Parser wiki!
-[[_TOC_]]
-
 
 
 
