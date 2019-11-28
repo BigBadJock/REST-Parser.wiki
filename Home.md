@@ -34,9 +34,9 @@ GET /items?surname[eq]smith
 ## Request examples
 
 ```
-GET /items?$sort_by=asc(surname)
-GET /items?$sort_by=desc(surname)
-GET /items?$sort_by=asc(surname)+asc(firstname)
+GET /items?$sort_by_asc=surname
+GET /items?$sort_by_desc=surname
+GET /items?$sort_by_asc=surname&sort_by_desc=firstname
 ```
 
 # Pagination
