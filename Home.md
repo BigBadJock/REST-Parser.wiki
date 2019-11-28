@@ -20,7 +20,7 @@ Services that support $filter SHOULD support the following minimal set of operat
 |or	|Logical or	|price[le]=3.5&filterOperator=OR&price[gt]=200|
 |not	|Logical negation	|filterOperator=NOTnot price le 3.5|
 |**Grouping Operators**	|	| |
-|( )	|Precedence grouping	|(priority eq 1 or city eq 'Redmond') and price gt 100|
+|( )	|Precedence grouping	|(priority[eq]=1&filterOperator=OR&city[eq]=Redmond)&price[gt}=100|
 
 ### request examples
 
