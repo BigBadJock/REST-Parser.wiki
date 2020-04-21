@@ -15,12 +15,7 @@ Services that support $filter SHOULD support the following minimal set of operat
 |lt	|Less than	|price[lt]=20|
 |le	|Less than or equal	|price[le]=100|
 |contains| contains the value| surname[contains]=Mac|
-|**Logical Operators**|	|	|
-|and	|Logical and	|price[le]=200&price[gt]=3.5|
-|or	|Logical or	|price[le]=3.5&filterOperator=OR&price[gt]=200|
-|not	|Logical negation	|filterOperator=NOTnot price le 3.5|
-|**Grouping Operators**	|	| |
-|( )	|Precedence grouping	|(priority[eq]=1&filterOperator=OR&city[eq]=Redmond)&price[gt}=100|
+
 
 ### request examples
 
