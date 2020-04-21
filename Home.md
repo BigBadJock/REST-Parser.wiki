@@ -34,9 +34,10 @@ GET /items?surname[eq]smith
 ## Request examples
 
 ```
-GET /items?$sort_by_asc=surname
-GET /items?$sort_by_desc=surname
-GET /items?$sort_by_asc=surname&sort_by_desc=firstname
+GET /items?$sort_by=surname
+GET /items?$sort_by[asc]=surname
+GET /items?$sort_by[desc]=surname
+GET /items?$sort_by[asc]=surname&sort_by[desc]=firstname
 ```
 
 # Pagination
@@ -96,7 +97,7 @@ GET /items?$sort_by_asc=surname&sort_by_desc=firstname
 # Putting it all together
 
 ```
-GET /items?surname[ge]=A&surname[lt]=b&hometown[eq]=Glasgow&sort_by=asc(surname)+asc(firstname)&$page=1&$pageSize=10
+GET /items?surname[contains]=Smi&hometown[eq]=Edinburgh&$sort_by[asc]=surname&sort_by[desc]=firstname&$page=1&$pageSize=10
 ```
 
 
