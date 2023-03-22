@@ -53,13 +53,40 @@ GET /items?$sort_by[asc]=surname&sort_by[desc]=firstname
         ...
         {  data item 10 }
     ],
-    "paging":  {
-        "previous":  "http://api.example.com/items/$page=1&$pageSize=10", 
-        "next":  "http://api.example.com/items/$page=3&$pageSize=10",
-        "page": 2
+    "Pagination": {
+        "PageNumber": 1,
+        "PageSize": 10,
+        "PageCount": 1,
+        "TotalCount": 9
     }
 }
+
+
+# Putting it all together
+
 ```
+GET /items?surname[contains]=Smi&hometown[eq]=Edinburgh&$sort_by[asc]=surname&sort_by[desc]=firstname&$page=1&$pageSize=10
+```
+
+
+
+
+
+
+# TO BE ADDED AT A LATER DATE
+
+## Return Previous/Next links in paging
+```
+    "paging":  {
+        "Previous":  "http://api.example.com/items/$page=1&$pageSize=10", 
+        "Next":  "http://api.example.com/items/$page=3&$pageSize=10",
+        "PageNumber": 1,
+        "PageSize": 10,
+        "PageCount": 1,
+        "TotalCount": 9
+    }
+
+
 
 ## Recordset count
  Developers who want to know the full number of records across all pages, MAY include the query parameter $count=true to tell the server to include the count of items in the response.
@@ -89,10 +116,5 @@ GET /items?$sort_by[asc]=surname&sort_by[desc]=firstname
 }
 ```
 
-# Putting it all together
-
-```
-GET /items?surname[contains]=Smi&hometown[eq]=Edinburgh&$sort_by[asc]=surname&sort_by[desc]=firstname&$page=1&$pageSize=10
-```
 
 
