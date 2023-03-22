@@ -73,7 +73,7 @@ GET /items?surname[contains]=Smi&hometown[eq]=Edinburgh&$sort_by[asc]=surname&so
 
 ## Return Previous/Next links in paging
 ```
-    "paging":  {
+    "Pagination":  {
         "Previous":  "http://api.example.com/items/$page=1&$pageSize=10", 
         "Next":  "http://api.example.com/items/$page=3&$pageSize=10",
         "PageNumber": 1,
@@ -81,7 +81,7 @@ GET /items?surname[contains]=Smi&hometown[eq]=Edinburgh&$sort_by[asc]=surname&so
         "PageCount": 1,
         "TotalCount": 9
     }
-
+```
 
 
 ## Recordset count
@@ -89,27 +89,22 @@ GET /items?surname[contains]=Smi&hometown[eq]=Edinburgh&$sort_by[asc]=surname&so
 
 ### Request
 
-`GET /items?$page=2&$pageSize=10&$count=true`
+`GET /items?$count=true`
 
 ### Result
 
-
 ```
-{
-    "data" : [
-        {  data item 1 with all relevant fields    },
-        {  data item 2   },
-        ...
-        {  data item 10 }
-    ],
-    "paging":  {
-        "previous":  "http://api.example.com/items/$page=1&$pageSize=10&$count=true", 
-        "next":  "http://api.example.com/items/$page=3&$pageSize=10&$count=true",
-        "page": 2,
-        "pageCount":5,
-        "recordCount": 45
-    }
-}
+   {
+       "data" : [
+           {  data item 1 with all relevant fields    },
+           {  data item 2   },
+           ...
+           {  data item 45 }
+       ],
+       "Pagination":  {
+           "TotalCount": 45
+       }
+   }
 ```
 
 
