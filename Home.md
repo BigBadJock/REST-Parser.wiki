@@ -60,17 +60,13 @@ GET /items?$sort_by[asc]=surname&sort_by[desc]=firstname
         "TotalCount": 9
     }
 }
-
+```
 
 # Putting it all together
 
 ```
 GET /items?surname[contains]=Smi&hometown[eq]=Edinburgh&$sort_by[asc]=surname&sort_by[desc]=firstname&$page=1&$pageSize=10
 ```
-
-
-
-
 
 
 # TO BE ADDED AT A LATER DATE
